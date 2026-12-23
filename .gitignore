@@ -1,0 +1,8 @@
+# Never commit PDFs or any merged output — this tool's users merge personal documents
+*.pdf
+!*/.gitkeep
+output/
+合并结果.pdf
+__pycache__/
+*.py[cod]
+.claude/
